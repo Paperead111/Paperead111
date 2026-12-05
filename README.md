@@ -1,15 +1,16 @@
 <!-- ═══════════════ PAPEREAD · GITHUB PROFILE ═══════════════ -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-hero.svg?v=32" width="100%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-hero.svg?v=33" width="100%"/>
 </div>
 
 <div align="left">
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-alt.svg?v=32" width="100%"/>
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-terminal.svg?v=32" width="100%"/>
-<a href="https://github.com/Paperead111/mind-service-AI-"><img width="66%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-main.svg?v=32"/></a> <a href="https://github.com/Paperead111/zfuse"><img width="32%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-side.svg?v=32"/></a>
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-metrics.svg?v=32" width="100%"/>
-<img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-stats-card.svg?v=32"/> <img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-streak-card.svg?v=32"/>
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-langs-card.svg?v=32" width="98%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-alt.svg?v=33" width="100%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-terminal.svg?v=33" width="100%"/>
+<a href="https://github.com/Paperead111/mind-service-AI-"><img width="66%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-main.svg?v=33"/></a> <a href="https://github.com/Paperead111/zfuse"><img width="32%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-side.svg?v=33"/></a>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-metrics.svg?v=33" width="100%"/>
+<img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-stats-card.svg?v=33"/> <img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-streak-card.svg?v=33"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-langs-card.svg?v=33" width="98%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-ticker.svg?v=33" width="100%"/>
 <img src="https://img.shields.io/badge/Java-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=openjdk&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/JavaScript-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=javascript&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Python-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=python&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/HTML5-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=html5&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/CSS3-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=css3&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Vue.js-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=vuedotjs&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Node.js-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=nodedotjs&amp;logoColor=FF6B85" height="20"/> 
 <img src="https://img.shields.io/badge/Blender-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=blender&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Git-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=git&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/GitHub-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=github&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Markdown-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=markdown&amp;logoColor=FF6B85" height="20"/> <img src="https://img.shields.io/badge/Windows-2A0008?style=flat-square&amp;labelColor=0d1117&amp;logo=windows&amp;logoColor=FF6B85" height="20"/>
 </div>
