@@ -1,4 +1,4 @@
-<!-- ═══════════════ PAPEREAD · BLACKWALL PROFILE ═══════════════ -->
+<!-- ═══════════════ PAPEREAD · GITHUB PROFILE ═══════════════ -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-hero.svg?v=20" width="100%"/>
 </div>
