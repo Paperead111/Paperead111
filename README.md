@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/hero.gif" width="860" alt="Peperead — pixel night city"></p>
 
-<p align="center"><img src="./assets/p-whoami.svg" width="860" alt="whoami"></p>
+<p align="center"><img src="./assets/p-whoami-v2.svg" width="860" alt="whoami"></p>
 
 <p align="center"><img src="./assets/p-about.svg" width="860" alt="about"></p>
 
@@ -25,3 +25,4 @@
   <img src="https://img.shields.io/badge/PIXEL%20ART-FF2F8E?style=flat-square" alt="Pixel Art">
   <img src="https://img.shields.io/badge/GAME%20DEV-7A3CFF?style=flat-square" alt="Game Dev">
 </p>
+
