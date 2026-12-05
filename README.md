@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero-v5.gif" width="860" alt="Peperead"></p>
+<p align="center"><img src="./assets/hero-v6.gif" width="860" alt="Peperead"></p>
 
 <p align="center"><img src="./assets/p-whoami-v6.svg" width="860" alt="whoami"></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><img src="./assets/p-stack-v7.svg" width="860" alt="stack"></p>
 
-<p align="center"><img src="./assets/snake-v1.gif" width="860" alt="snake"></p>
+<p align="center"><img src="./assets/snake-v2.gif" width="860" alt="snake"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
@@ -24,6 +24,7 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/PIXEL%20ART-FF2F8E?style=flat-square" alt="Pixel Art">
 </p>
+
 
 
 
