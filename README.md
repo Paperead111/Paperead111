@@ -4,7 +4,7 @@
 
 <p align="center"><img src="./assets/p-projects-v5.svg" width="860" alt="projects"></p>
 
-<p align="center"><img src="./assets/p-stack-v6.svg" width="860" alt="stack"></p>
+<p align="center"><img src="./assets/p-stack-v7.svg" width="860" alt="stack"></p>
 
 <p align="center"><img src="./assets/snake-v1.gif" width="860" alt="snake"></p>
 
@@ -24,5 +24,6 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/PIXEL%20ART-FF2F8E?style=flat-square" alt="Pixel Art">
 </p>
+
 
 
