@@ -19,10 +19,10 @@
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-projects.svg?v=4" width="100%"/>
 
 <a href="https://github.com/Paperead111/mind-service-AI-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=mind-service-AI-&bg_color=135,000000,140208&title_color=ff6b85&icon_color=ff003c&text_color=d1d5db&border_color=7a001e"/>
+  <img width="48%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-pin-mind.svg?v=5"/>
 </a>
 <a href="https://github.com/Paperead111/zfuse">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=zfuse&bg_color=135,000000,140208&title_color=ff6b85&icon_color=ff003c&text_color=d1d5db&border_color=7a001e"/>
+  <img width="48%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-pin-zfuse.svg?v=5"/>
 </a>
 
 🧠 **mind-service-AI-** — 常驻 AI 个体意识：心跳常驻、记忆累积、情绪演化，LLM 只是输出层
@@ -34,10 +34,10 @@
 
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-stats.svg?v=4" width="100%"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Paperead111&show_icons=true&bg_color=135,000000,140208&title_color=ff6b85&icon_color=ff003c&text_color=d1d5db&border_color=7a001e&rank_icon=github"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Paperead111&background=000000,140208&border=7A001E&ring=FF003C&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6B85&sideLabels=D1D5DB&dates=6B7280"/>
+<img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-stats-card.svg?v=5"/>
+<img width="49%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-streak-card.svg?v=5"/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paperead111&layout=compact&bg_color=135,000000,140208&title_color=ff6b85&text_color=d1d5db&border_color=7a001e"/>
+<img width="42%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-langs-card.svg?v=5"/>
 
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-divider.svg?v=4" width="100%"/>
 
