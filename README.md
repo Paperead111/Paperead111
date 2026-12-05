@@ -8,7 +8,7 @@
 
 <p align="center"><img src="./assets/p-status.svg" width="860" alt="status"></p>
 
-<p align="center"><br>
+<p align="center"><br><br>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -25,4 +25,5 @@
   <img src="https://img.shields.io/badge/PIXEL%20ART-FF2F8E?style=flat-square" alt="Pixel Art">
   <img src="https://img.shields.io/badge/GAME%20DEV-7A3CFF?style=flat-square" alt="Game Dev">
 </p>
+
 
