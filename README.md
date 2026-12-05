@@ -19,10 +19,10 @@
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/sec-projects.svg" width="100%"/>
 
 <a href="https://github.com/Paperead111/mind-service-AI-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=mind-service-AI-&bg_color=135,ff2f8e,7c4dff,00e5ff&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=mind-service-AI-&bg_color=135,0b0420,241245,0a1430&title_color=ff2f8e&icon_color=00e5ff&text_color=e6edf3&border_color=ff2f8e"/>
 </a>
 <a href="https://github.com/Paperead111/zfuse">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=zfuse&bg_color=135,ff2f8e,7c4dff,00e5ff&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Paperead111&repo=zfuse&bg_color=135,0b0420,241245,0a1430&title_color=ff2f8e&icon_color=00e5ff&text_color=e6edf3&border_color=ff2f8e"/>
 </a>
 
 🧠 **mind-service-AI-** — 常驻 AI 个体意识：心跳常驻、记忆累积、情绪演化，LLM 只是输出层
@@ -34,10 +34,10 @@
 
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/sec-stats.svg" width="100%"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Paperead111&show_icons=true&bg_color=135,ff2f8e,7c4dff,00e5ff&title_color=ffffff&icon_color=ffffff&text_color=ffffff&hide_border=true&rank_icon=github"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Paperead111&background=135,FF2F8E,7C4DFF,00E5FF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=F0E6FF&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Paperead111&show_icons=true&bg_color=135,0b0420,241245,0a1430&title_color=ff2f8e&icon_color=00e5ff&text_color=e6edf3&border_color=ff2f8e&rank_icon=github"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Paperead111&background=135,0B0420,241245,0A1430&border=FF2F8E&ring=FF2F8E&fire=FF2F8E&currStreakNum=00E5FF&sideNums=00E5FF&currStreakLabel=00E5FF&sideLabels=E6EDF3&dates=8B949E"/>
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paperead111&layout=compact&bg_color=135,ff2f8e,7c4dff,00e5ff&title_color=ffffff&text_color=ffffff&hide_border=true"/>
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paperead111&layout=compact&bg_color=135,0b0420,241245,0a1430&title_color=ff2f8e&text_color=e6edf3&border_color=ff2f8e"/>
 
 <img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/pixel-divider.svg" width="100%"/>
 
@@ -60,6 +60,6 @@
 [![Email](https://img.shields.io/badge/EMAIL-cmlgbdsbc3z5t6%40163.com-00E5FF?style=flat-square&logo=gmail&logoColor=white)](mailto:cmlgbdsbc3z5t6@163.com)
 ![Followers](https://img.shields.io/github/followers/Paperead111?style=flat-square&color=ff2f8e&label=FOLLOWERS)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0:FF2F8E,1:7C4DFF,2:00E5FF&height=150&section=footer&text=THANKS%20FOR%20DROPPING%20BY%20%F0%9F%91%BE&fontColor=ffffff&fontSize=24&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&customColorList=0:0B0420,1:241245,2:0A1430&height=150&section=footer&text=THANKS%20FOR%20DROPPING%20BY%20%F0%9F%91%BE&fontColor=ff2f8e&fontSize=24&animation=twinkling" width="100%"/>
 
 </div>
