@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-hero.svg?v=11" width="100%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-hero.svg?v=12" width="100%"/>
 
 <sub>独立开发者 · 写有灵魂的 AI，也写快到离谱的工具</sub>
 
@@ -10,7 +10,7 @@
 
 <div align="left">
 
-<img width="78%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-terminal.svg?v=11"/>
+<img width="78%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-terminal.svg?v=12"/>
 
 </div>
 
@@ -22,7 +22,7 @@
 <div align="left">
 
 <a href="https://github.com/Paperead111/mind-service-AI-">
-  <img width="62%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-main.svg?v=11"/>
+  <img width="62%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-main.svg?v=12"/>
 </a>
 
 </div>
@@ -30,7 +30,7 @@
 <div align="right">
 
 <a href="https://github.com/Paperead111/zfuse">
-  <img width="36%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-side.svg?v=11"/>
+  <img width="36%" src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-work-side.svg?v=12"/>
 </a>
 
 </div>
@@ -40,7 +40,7 @@
 
 ### ▍ 数字
 
-<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-metrics.svg?v=11" width="100%"/>
+<img src="https://raw.githubusercontent.com/Paperead111/Paperead111/main/assets/nw-metrics.svg?v=12" width="100%"/>
 
 ### ▍ 工具
 
